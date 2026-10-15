@@ -4,3 +4,6 @@
 [submodule "openvino.genai"]
 	path = openvino.genai
 	url = https://github.com/openvinotoolkit/openvino.genai.git
+[submodule "model_server"]
+	path = model_server
+	url = https://github.com/openvinotoolkit/model_server.git
