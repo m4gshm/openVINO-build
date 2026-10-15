@@ -1,0 +1,6 @@
+[submodule "openvino"]
+	path = openvino
+	url = https://github.com/openvinotoolkit/openvino.git
+[submodule "openvino.genai"]
+	path = openvino.genai
+	url = https://github.com/openvinotoolkit/openvino.genai.git
